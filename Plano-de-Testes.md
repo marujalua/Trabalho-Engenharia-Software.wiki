@@ -1,0 +1,3 @@
+- O desenvolvimento do produto será feito através do método TDD (Test Driven Development), onde os teste serão feitos antes da própria _feature_. 
+- Em caso de alterações significativas em módulos, serão feitos testes de integração para garantir o funcionamento. 
+- Em cada **major release** serão feitos teste alpha e beta além de um **release candidate** para garantir o funcionamento das partes mais importantes.
